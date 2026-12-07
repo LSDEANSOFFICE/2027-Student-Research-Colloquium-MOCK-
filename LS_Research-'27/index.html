@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>2027 Student Research Colloquium</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--ink:#1c1830;--bg:#fff;--soft:#f4f1fa;--navy:#1d1830;--card:#2b2347;--gold:#e0a850;--purple:#4c1d95;--lav:#d9cfe8;--line:#e6e2ee;--muted:#5d5873;--text:#1c1830;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14111f;--soft:#1d1830;--text:#ece8f5;--line:#322b4a;--muted:#aaa3c2;--purple:#c4b0f5;--lav:#3a2f5c}}
+:root[data-theme="dark"]{--bg:#14111f;--soft:#1d1830;--text:#ece8f5;--line:#322b4a;--muted:#aaa3c2;--purple:#c4b0f5;--lav:#3a2f5c}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,sans-serif}
+h1,h2,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+nav{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .logo{display:flex;align-items:center;color:var(--text);text-decoration:none;font-family:Georgia,serif;font-weight:700;font-size:17px}
+nav .logo img{height:32px;width:auto;display:block}
+nav div a{margin-left:22px;font-size:13px;color:var(--text);text-decoration:none}
+.hero{background:var(--navy);color:#fff;padding:80px 5vw 56px}
+.wrap{max-width:900px;margin:0 auto}
+.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin:0 0 20px}
+.hero h1{font-size:clamp(36px,6vw,54px);margin:0 0 20px;line-height:1.1}
+.hero p{margin:0;color:#d7d2e6}
+.count{display:flex;gap:14px;margin:28px 0;flex-wrap:wrap}
+.count div{background:var(--card);border-radius:10px;width:108px;padding:16px 0;text-align:center}
+.count b{display:block;font-size:24px;font-weight:600}
+.count span{font-size:12px;color:#cfc8e4}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:10px 18px;border-radius:8px;font-size:13px;text-decoration:none;border:1px solid var(--gold);color:var(--gold)}
+.btn.fill{background:var(--gold);color:#1d1830;font-weight:600}
+.keynote{background:var(--soft);padding:64px 5vw}
+.keynote .wrap{display:flex;gap:40px;align-items:center;flex-wrap:wrap}
+.photo{width:200px;height:200px;border-radius:50%;background:var(--lav);flex:none}
+.keynote .eyebrow{color:var(--purple);margin-bottom:8px}
+.keynote h2{font-size:32px;margin:0 0 6px}
+.keynote small{color:var(--muted);display:block}
+.keynote em{display:block;font:italic 600 18px Georgia,serif;margin:10px 0 6px}
+.keynote a{color:var(--purple);font-size:13px}
+.talks{padding:64px 5vw}
+.talks h2{font-size:32px;margin:0 0 8px}
+.note{margin:0 0 20px;font-size:13px;color:var(--muted)}
+label{font-size:12px;color:var(--muted)}
+input{display:block;width:100%;max-width:420px;margin:6px 0 16px;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);font:inherit}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chips button{font:inherit;font-size:12px;padding:7px 14px;border-radius:20px;border:1px solid var(--line);background:var(--bg);color:var(--text);cursor:pointer}
+.chips button.on{background:var(--purple);border-color:var(--purple);color:#fff}
+:root:not([data-theme="light"]) .chips button.on{color:#14111f}
+.row{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:14px 0;border-top:1px solid var(--line)}
+.row b{font-size:14px}
+.row span{font-size:13px;color:var(--purple);white-space:nowrap}
+.none{color:var(--muted);padding:16px 0}
+summary.row{cursor:pointer;list-style:none}
+summary.row::-webkit-details-marker{display:none}
+summary.row:hover b{text-decoration:underline}
+summary.row span::after{content:" ▾"}
+details[open] summary.row span::after{content:" ▴"}
+.detail{padding:0 0 18px;max-width:720px}
+.detail .ft{font:700 17px/1.35 Georgia,serif;margin:0 0 6px;color:var(--text)}
+.detail .poster{display:inline-block;font-size:13px;color:var(--purple);margin-bottom:12px}
+.detail small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.detail p{margin:0 0 6px;font-size:14px;color:var(--text)}
+.ack{background:var(--soft);padding:64px 5vw}
+.ack h2{font-size:32px;margin:0 0 24px}
+.ack h3{font:600 13px Inter,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--purple);margin:28px 0 10px}
+.ack h3:first-of-type{margin-top:0}
+.ack ul{list-style:none;margin:0;padding:0}
+.ack li{padding:6px 0;font-size:14px}
+footer{background:var(--navy);color:#d7d2e6;font-size:12px;padding:28px 5vw}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{color:var(--gold)}
+@media(max-width:560px){nav div a{margin-left:12px}.row{flex-direction:column;align-items:flex-start;gap:4px}}
+</style>
+</head>
+<body>
+<nav>
+<!-- Replace logo.png with the NYU Liberal Studies logo file. If it is missing, the text fallback shows. -->
+<a class="logo" href="#overview" aria-label="NYU Liberal Studies"><img src="./Images/a_sliberalstudies_black.jpg" alt="NYU Liberal Studies" onerror="this.replaceWith(document.createTextNode('NYU Liberal Studies'))"></a>
+<div><a href="#overview">Overview</a><a href="#keynote">Keynote</a><a href="#presenters">Presenters</a><a href="#acknowledgements">Acknowledgements</a><a href="https://christinafikru.wasmer.app/LS-p/index.html">Archive</a></div></nav>
+
+<header class="hero" id="overview"><div class="wrap">
+<p class="eyebrow">NYU Liberal Studies · Spring 2027</p>
+<h1>2027 Student Research Colloquium</h1>
+<p>An annual showcase of exemplary student research from across the Liberal Studies community.<br><span id="when">[Date] · [Time]</span> · Kimmel Center</p>
+<div class="count"><div><b id="d">--</b><span>days</span></div><div><b id="h">--</b><span>hours</span></div><div><b id="m">--</b><span>minutes</span></div></div>
+<div class="btns"><a class="btn fill" id="rsvp" href="#" target="_blank" rel="noopener">RSVP</a><a class="btn" id="cal" href="#">Add to calendar</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Kimmel+Center+for+University+Life+New+York" target="_blank" rel="noopener">Directions</a></div>
+</div></header>
+
+<section class="keynote" id="keynote"><div class="wrap">
+<div class="photo" role="img" aria-label="Keynote speaker photo placeholder"></div>
+<div><p class="eyebrow">Keynote speaker</p><h2>[Speaker name]</h2><small>[Title and affiliation]</small><em>“[Keynote title]”</em><a href="#">View faculty bio</a></div>
+</div></section>
+
+<section class="talks" id="presenters"><div class="wrap">
+<h2>Student Presentations</h2>
+<p class="note">Presenters are listed alphabetically by first name.</p>
+<label for="q">Search by name or category</label>
+<input id="q" type="search">
+<div class="chips" id="chips"></div>
+<div id="list"></div>
+</div></section>
+
+<section class="ack" id="acknowledgements"><div class="wrap">
+<h2>Acknowledgements</h2>
+<h3>Student Poster Competition Judges</h3>
+<ul>
+<li>[Judge name]</li>
+<li>[Judge name]</li>
+<li>[Judge name]</li>
+</ul>
+<h3>Event Coordination</h3>
+<ul>
+<li>[Academic Affairs team member]</li>
+<li>[Dean’s Office team member]</li>
+<li>[Supplier / vendor]</li>
+</ul>
+</div></section>
+
+<footer><div class="wrap"><span>2027 Liberal Studies Student Research Colloquium</span><a href="https://lsdeansoffice.github.io/LS-2026-Research-Colloquium/">2026 Colloquium Webiste</a></div></footer>
+
+<script>
+// Event start (local time). Assumed placeholder: Friday, April 2, 2027, 9:30 AM.q
+const EVENT = new Date(2027, 3, 2, 9, 30);
+const SHOW_DATE_TEXT = false; // set true to replace "[Date] · [Time]" with the date above
+const RSVP_URL = "#"; // placeholder: paste the events calendar RSVP link here
+// n = name, f = full title, a = abstract, c = category,
+// p = link to the student's poster (set sharing to "Anyone with the link can view").
+// Only include p if the student gave permission; with no p, the "View the poster" link is hidden.
+// const POSTER = "/img/Mock1.pdf"; // placeholder: replace per student
+// const TALKS = [
+//  {n:"Aishwarya Somakandan",c:"Health",
+//   f:"Donors, Doubts, & DMs: Social Media and Peer Influence on High School Students’ Blood Donation Attitudes",
+//   a:"[Abstract goes here./TBR]",p:POSTER},
+//  {n:"Clara Hagedorn",c:"Politics",
+//   f:"Digital Dominos: How US Sanctions Overlooked the Rise of Digital Authoritarianism in Venezuela",
+//   a:"[Abstract goes here./TBR]",p:POSTER},
+//  {n:"Makenzie Battle",c:"Identity",
+//   f:"The Duality of Me: An Autoethnography about the Complexity of Dual Identities",
+//   a:"[Abstract goes here./TBR]",p:POSTER},
+//  {n:"Nikhil Mallya",c:"Technology",
+//   f:"Artificial Intelligence’s Advancement on Fragment Decoding",
+//   a:"[Abstract goes here./TBR]",p:POSTER}
+// ];
+
+const TALKS = [
+  {
+    n: "Aishwarya Somakandan",
+    c: "Health",
+    f: "TITLE GOES HERE",
+    a: "[Abstract goes here]",
+    p: "./Images/mock1.pdf"
+  },
+  {
+    n: "Clara Hagedorn",
+    c: "Politics",
+  f: "TITLE GOES HERE",
+    a: "[Abstract goes here]",
+    p: "./Images/mock2.pdf"
+  },
+  {
+    n: "Makenzie Battle",
+    c: "Identity",
+    f: "TITLE GOES HERE",
+    a: "[Abstract goes here]",
+    p: "./Images/mock2.pdf"
+  }
+];
+TALKS.sort((x,y)=>x.n.localeCompare(y.n)); // alphabetical by first name
+// --------------------
+const $=id=>document.getElementById(id);
+function tick(){
+ let s=Math.max(0,Math.floor((EVENT-new Date())/1000));
+ $('d').textContent=Math.floor(s/86400);
+ $('h').textContent=String(Math.floor(s%86400/3600)).padStart(2,'0');
+ $('m').textContent=String(Math.floor(s%3600/60)).padStart(2,'0');
+}
+tick();setInterval(tick,30000);
+if(SHOW_DATE_TEXT)$('when').textContent=EVENT.toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'})+' · 9:30 AM';
+$('rsvp').href=RSVP_URL;
+// calendar (.ics download via data URI)
+const p=x=>x.toISOString().replace(/[-:]|\.\d+/g,'');
+const end=new Date(EVENT.getTime()+3.5*3600e3);
+$('cal').href='data:text/calendar;charset=utf-8,'+encodeURIComponent(['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT','DTSTART:'+p(EVENT),'DTEND:'+p(end),'SUMMARY:2027 Student Research Colloquium','LOCATION:Kimmel Center for University Life','END:VEVENT','END:VCALENDAR'].join('\r\n'));
+$('cal').download='colloquium-2027.ics';
+// filters
+let cat='All';
+const cats=['All',...new Set(TALKS.map(x=>x.c))];
+$('chips').innerHTML=cats.map(c=>`<button class="${c===cat?'on':''}">${c}</button>`).join('');
+$('chips').onclick=e=>{if(e.target.tagName!=='BUTTON')return;cat=e.target.textContent;[...$('chips').children].forEach(b=>b.classList.toggle('on',b.textContent===cat));render()};
+$('q').oninput=render;
+function render(){
+ const q=$('q').value.toLowerCase();
+ const r=TALKS.filter(x=>(cat==='All'||x.c===cat)&&(x.n+x.f+x.a+x.c).toLowerCase().includes(q));
+ $('list').innerHTML=r.length?r.map(x=>{
+  const poster=x.p?`<a class="poster" href="${x.p}" target="_blank" rel="noopener">View the poster ↗</a>`:'';
+  return `<details class="item"><summary class="row"><b>${x.n}</b><span>${x.c}</span></summary><div class="detail"><p class="ft serif">${x.f}</p>${poster}<small>Abstract</small><p>${x.a}</p></div></details>`;
+ }).join(''):'<div class="none">No presentations match.</div>';
+}
+render();
+</script>
+</body>
+</html>
